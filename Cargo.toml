@@ -1,0 +1,28 @@
+[package]
+name = "hahastealer"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "hahastealer"
+path = "main.rs"
+
+[dependencies]
+aes-gcm = "0.10"
+base64 = "0.22"
+chacha20poly1305 = "0.10"
+chrono = "0.4"
+hex-literal = "0.4"
+lazy_static = "1.4"
+libloading = "0.8"
+log = "0.4"
+log4rs = "1.3"
+pbkdf2 = "0.12"
+rand = "0.8"
+rust-ini = "0.21.3"
+rusqlite = { version = "0.31", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+walkdir = "2.5.0"
+windows = { version = "0.54", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Cryptography", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_System_Registry", "Win32_System_ProcessStatus", "Win32_System_Environment", "Win32_UI_Shell", "Win32_System_LibraryLoader", "Win32_Security_Authorization", "Win32_Security_Credentials"] }
